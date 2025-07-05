@@ -22,7 +22,7 @@ const App = () => {
       <h1>Here we go for the URL shortner</h1>
       <div style={{padding:"2rem" }}>
         <form onSubmit={handleSubmit}>
-          <label htmlFor="actual_url">enter actual_url: </label>
+          <label htmlFor="actual_url">Enter actual_url: </label>
           <input
             type="text"
             placeholder="actual_url here"

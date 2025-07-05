@@ -5,7 +5,7 @@
 
   color-scheme: light dark;
   color:black;
-  background-color: rgb(79, 138, 152);
+  background-color:#E3D2C3;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -52,12 +52,12 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #222222;
   cursor: pointer;
   transition: border-color 0.25s;
 }
 button:hover {
-  border-color: rgb(2, 123, 111);
+  border-color:#2A4759;
   border-width: 0.3cap;
 }
 button:focus,
