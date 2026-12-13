@@ -6,7 +6,7 @@ import connect from "./connect.js";
 import router from "./Router/urlRoute.js";
 
 const app = express();
-app.use(cors());
+app.use(cors({ origin: process.env.FRONTEND_URL || 'http://localhost:3000' }));
 
 app.use(express.json());
 app.use("/",router);  //“Use all the routes defined in urlRouter (GET, POST, etc.) for the / path.”
